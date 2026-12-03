@@ -2,6 +2,8 @@
 
 Database aset (gambar, game, quotes) buat bot WhatsApp & Telegram **Lyneva** by **Nimzz**.
 
+Repo: https://github.com/NimzzAI/Lyneva-Assets
+
 ## Struktur
 
 ```
@@ -13,6 +15,7 @@ Music/
 └── sad-music/        audio (opsional)
 Quotes/
 └── quotes-source/    quotes, pantun, puisi, fakta
+Extra/                koleksi tambahan (belum dipakai bot)
 ```
 
 ## Format
@@ -32,11 +35,13 @@ Quotes/
 
 ## Pakai di bot
 
-Ganti base URL di `lyneva.js` dan `x-system/telegram/lyneva.js` ke repo ini:
+Base URL:
 
 ```
-https://raw.githubusercontent.com/USERNAME/REPO/main/
+https://raw.githubusercontent.com/NimzzAI/Lyneva-Assets/main/
 ```
+
+Ganti base URL di `lyneva.js` dan `x-system/telegram/lyneva.js` ke link di atas.
 
 Branch harus `main`.
 
@@ -49,4 +54,4 @@ Edit atau tambah file `.json` sesuai format di atas, lalu pull request.
 - [Fandyyy](https://github.com/NzrlAfndi)
 - [Erlan](https://github.com/ERLANRAHMAT)
 - [Eabdalmufid](https://github.com/eabdalmufid)
-- [Rominaru](https://github.com/leuthra)# Lyneva-Assets
+- [Rominaru](https://github.com/leuthra)
