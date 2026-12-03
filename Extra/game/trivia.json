@@ -1,0 +1,17 @@
+[
+  { "question": "Apa ibu kota Prancis?", "answers": ["London", "Berlin", "Paris", "Madrid"], "correct": 2 },
+  { "question": "Planet apa yang dijuluki Planet Merah?", "answers": ["Venus", "Mars", "Jupiter", "Saturnus"], "correct": 1 },
+  { "question": "Apa mamalia terbesar di dunia?", "answers": ["Gajah", "Paus Biru", "Jerapah", "Kuda Nil"], "correct": 1 },
+  { "question": "Siapa pelukis Mona Lisa?", "answers": ["Van Gogh", "Picasso", "Da Vinci", "Michelangelo"], "correct": 2 },
+  { "question": "Apa simbol kimia untuk emas?", "answers": ["Go", "Gd", "Au", "Ag"], "correct": 2 },
+  { "question": "Tahun berapa Perang Dunia II berakhir?", "answers": ["1943", "1944", "1945", "1946"], "correct": 2 },
+  { "question": "Apa negara terkecil di dunia?", "answers": ["Monaco", "Vatikan", "San Marino", "Liechtenstein"], "correct": 1 },
+  { "question": "Ada berapa benua di dunia?", "answers": ["5", "6", "7", "8"], "correct": 2 },
+  { "question": "Apa zat alami paling keras?", "answers": ["Emas", "Besi", "Berlian", "Platinum"], "correct": 2 },
+  { "question": "Samudra apa yang paling luas?", "answers": ["Atlantik", "Hindia", "Arktik", "Pasifik"], "correct": 3 },
+  { "question": "Apa ibu kota Jepang?", "answers": ["Osaka", "Kyoto", "Tokyo", "Nagoya"], "correct": 2 },
+  { "question": "Berapa jumlah pemain sepak bola dalam satu tim di lapangan?", "answers": ["9", "10", "11", "12"], "correct": 2 },
+  { "question": "Apa bahasa pemrograman yang dibuat oleh Brendan Eich?", "answers": ["Python", "JavaScript", "Ruby", "PHP"], "correct": 1 },
+  { "question": "Gunung tertinggi di dunia?", "answers": ["K2", "Everest", "Kilimanjaro", "Fuji"], "correct": 1 },
+  { "question": "Apa mata uang resmi Jepang?", "answers": ["Won", "Yuan", "Yen", "Ringgit"], "correct": 2 }
+]
